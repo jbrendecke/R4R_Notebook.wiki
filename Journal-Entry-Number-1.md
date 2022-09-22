@@ -1,5 +1,3 @@
-# R4R2022 Notebook for Jordann Brendecke
-
 ## Entry Number 1 for 09/14/2022
 
 The past few weeks have been the start of the Root for Resilenacne cohort. Getting a more formal training on Data Science has so far been really interesting, especially seeing how it varies among people in different fields. So far in my work, data science has always been referred to as this sort of broad and loosely defining subject but never really discussed more. Furthermore, most tools used in data science are not formally taught in any of my department's classes. As a result, there are a lot of tools/software that I did not know existed or are not aware of their full capabilities. Hopefully being in this cohort will give me a lot of exposure to this field and will allow me to pass this knowledge to other people in my department.
