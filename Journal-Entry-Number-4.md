@@ -1,5 +1,5 @@
 ## Data Management
-This week in FOSS we discussed data management practices as this allows research groups to effectively keep track of their data throughout the project. 
+This week in FOSS we discussed data management practices as this allows research groups to effectively keep track of their data throughout the project. Having an organized plan throughout one's project can ease confusion when you look back at your work or someone wants to reproduce your work. This means keeping track of all your metadata and storing your data on multiple platforms. Below is a general cycle to follow for data management. 
 
 Plan>Collect>Assure>Describe>Preserve>Discover>Integrate>Analyze>Repeat
 ### Metadata and my research:
