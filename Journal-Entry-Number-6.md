@@ -1,10 +1,10 @@
 # Git and GitHub
 In Foss this week we learned about git which is similar to GitHub but uses command line while GitHub is the online interface. During the course we opened a terminal on cyverse and created a txt document to upload to GitHub and track changes. Important functions include:
-git clone
-git status
-git pull
-git push
-git commit 
+* git clone
+* git status
+* git pull
+* git push
+* git commit 
 
 
 
