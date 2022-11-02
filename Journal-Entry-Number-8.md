@@ -1,5 +1,11 @@
 ## Foss Overview
-This week we went into a deep dive into containers and what uses they can be used for. We opened a codespace 
+This week we went into a deep dive into containers and what uses they can be used for. We opened a codespace from GitHub to work via command line with containers. Here, we were able to search for images(which are basically folders for containers... "when an image is run it becomes a container"). Some command lines:
+* docker search -> search for registries 
+* docker pull [container] -> pulls/downloads an image into your shell
+* docker run [container]:lastest -> runs the lastest version of image(most used command)
+* docker images -> list all images in your system
+* docker ps -> shows all containers running
+* docker rm -> removes images from your system
 
 
 ## Capstone Update
