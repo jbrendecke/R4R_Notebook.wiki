@@ -1,0 +1,7 @@
+## Capstone Update
+I am still continuing to update my website. For the most part, things are coming along pretty well, just a lot of trial and error to get things to work. Profiles for my research group are pretty much done. I also uploaded a few photos from our research to be used on the website. Furthermore, I added contact information for our group as well as links to our department, NASA work, etc.    
+
+I also need to update my wiki for future students when they need to update/add information. I think the biggest changes that they will need to make are adding publications and adding new profiles for new students. So far my research project is still in its beginning stages and we don't have any publications yet, hopefully, this will change come spring and I can add more information for adding publications. 
+
+## Final Presentation 
+Currently, my final presentation is set for December 9th. I will mostly be presenting to my research group and a few other students. Right now, the current plan is to give a good overview of what we have learned this semester. This will include what is open science and why it is important, reproducibility, and tools for open science (git/github, containers, etc.). I'll also likely spend a little bit of my time talking about git pages since that is what my capstone has used and I've worked with most. 
